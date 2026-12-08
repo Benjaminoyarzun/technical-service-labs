@@ -13,7 +13,7 @@ A collection of practical IT support and technical service case studies, focused
 
 | ID | Case | Category | Status |
 |---|---|---|---|
-| LAB-01 | Diagnóstico y migración de entorno de trabajo | Maintenance / Migration | In progress |
+| LAB-01 | Work Enviroment Diagnosis and Migration | Maintenance / Migration | In progress |
 
 ## Documentation Structure
 
