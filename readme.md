@@ -20,10 +20,10 @@ A collection of practical IT support and technical service case studies, focused
 Each case study includes, when applicable:
 
 - **README:** Case overview and navigation.
-- **Informe:** Technical procedure, findings and conclusions.
-- **Inventario:** Hardware and software involved.
-- **Referencias:** Tools and technical documentation.
-- **Evidencias:** Photographic records and supporting material.
+- **Technical-report:** Technical procedure, findings and conclusions.
+- **hardware-software-inventory:** Hardware and software involved.
+- **References:** Tools and technical documentation.
+- **Evidences:** Photographic records and supporting material.
 
 ## Notes
 
